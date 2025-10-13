@@ -7,7 +7,7 @@
   "phone": "+55(11) 99698-3359",
   "email": "talesnunes.siqueira@gmail.com",
   "aboutMe": [
-    "Desenvolvedor Full Stack em formação, com boa base técnica, raciocínio lógico e foco em soluções práticas. Experiência em projetos acadêmicos e pessoais, com boa comunicação e capacidade de trabalho em equipe."
+    "Sou um desenvolvedor Full Stack apaixonado por tecnologia e aprendizado contínuo. Tenho experiência prática com Java, Spring Boot e React, além de interesse em arquitetura de software e boas práticas de desenvolvimento. Busco sempre evoluir tecnicamente e contribuir com soluções que gerem valor real ao negócio."
   ],
   "skills": {
     "hardSkills": [
@@ -40,7 +40,6 @@
     "softSkills": [
       "Comunicação",
       "Trabalho em Equipe",
-      "Empatia",
       "Proatividade",
       "Criatividade",
       "Resolução de problemas",
@@ -52,7 +51,7 @@
   },
   "languages": [
     "Português Nativo",
-    "Inglês Avançado",
+    "Inglês Intermediário",
     "Espanhol Básico"
   ],
   "projetos": [
@@ -66,15 +65,15 @@
     },
     {
       "name": "Backend de um E-commerce (Java, Springboot)",
-      "url": "https://github.com/Tales-Nunes/workshop-springboot3-jpa"
+      "url": "https://github.com/Tales-Nunes/workshop-springboot3-jpa" 
     }
 
   ],
   "professionalExperience": [
-    {
+   {
       "name": "Full-Stack Developer / Muralis",
-      "period": "07/2025 - Até o momento.",
-      "description": "Estagiário."
+      "period": "07/2025 - 09/2025",
+      "description": "Desenvolvedor Full Stack em programa de estágio na Muralis, atuando com Java, Spring Boot, React e DevOps, aplicando metodologias ágeis (Scrum) e utilizando Azure DevOps. Responsável pelo desenvolvimento de APIs, integração de sistemas e melhorias contínuas no ciclo de entrega."
     }
   ],
    "certificados": [
